@@ -1,19 +1,20 @@
 # Internship Projects
 
 ## About
-This repository contains projects, practical tasks and learning activities completed during my internship at Monit.
+This repository contains coding tasks, practical assignments and development work completed during my internship at Monit.
 
 ## Technologies Used
 - HTML5
 - CSS3
 - JavaScript
-- React.js (where applicable)
+- React.js
 
-## Learning Experience
-- Practicing web development concepts.
-- Working on practical development tasks.
-- Improving frontend development skills.
-- Learning to build and maintain web applications.
+## What I Worked On
+- Practicing frontend development.
+- Building and improving web pages.
+- Working on React components.
+- Completing practical coding tasks.
+- Improving problem-solving and development skills.
 
 ## Author
 ROMAISA SHAHBAZ
